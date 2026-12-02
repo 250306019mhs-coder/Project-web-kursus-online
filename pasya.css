@@ -105,3 +105,17 @@ footer {
     font-size: 1rem;
     box-sizing: border-box;
 }
+
+nav ul, .navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #EC4899; /* Pink cerah modern */
+    font-family: Arial, sans-serif;
+    list-style-type: none;
+    margin: 0;
+    padding: 10px 18px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(236, 72, 153, 0.25);
+}
