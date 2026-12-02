@@ -141,3 +141,10 @@ nav ul a:hover, .navbar ul a:hover {
 nav ul a:active, .navbar ul a:active {
     transform: scale(0.97);
 }
+/* Kontainer luar nav */
+nav, .navbar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
